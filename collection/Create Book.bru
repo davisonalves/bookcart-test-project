@@ -1,0 +1,25 @@
+meta {
+  name: Create Book
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/api/book
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{authToken}}
+  Content-Type: multipart/form-data
+}
+
+body:multipart-form {
+  bookFormData: {"bookId":0,"title":"Teste","author":"Teste Author","category":"Fantasy","price":15.99}
+}
+
+settings {
+  encodeUrl: false
+  timeout: 0
+}

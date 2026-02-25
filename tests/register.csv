@@ -1,0 +1,7 @@
+ID,Priority,Name,Traceability
+CT005,High,Registration performed successfully by entering valid details,US002
+CT006,High,Access is denied by informing an already registered username,US002
+CT007,Medium,A message is displayed when a required field is not filled in,US002
+CT008,Medium,A message is displayed when the password confirmation does not match the password,US002
+CT009,Medium,The password strength is evaluated when the user types a password,US002
+CT010,Low,The password is displayed when you click the preview icon,US002
